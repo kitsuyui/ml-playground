@@ -20,7 +20,7 @@ sync = [
     {cmd = "uv sync"},
 ]
 coverage = [
-    {cmd = "pytest --cov=src --doctest-modules --cov-report=xml tests"},
+    {cmd = "pytest --cov=src --cov-branch --doctest-modules --cov-report=xml tests"},
 ]
 build = [
     { cmd = "uv build"},
